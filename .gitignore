@@ -1,0 +1,8 @@
+*.bin
+*.md5
+*.ips
+*.zip
+*.png
+wkwzxzb.md
+__pycache__/
+*.pyc
